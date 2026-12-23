@@ -1,0 +1,40 @@
+# Bibliotecas del Módulo V. Instálalas con:  pip install -r requirements.txt
+# (en Google Colab casi todas vienen incluidas; ahí instala solo la que falte)
+
+# Base
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+plotly
+openpyxl
+jupyter
+
+# Modelos
+scikit-learn
+statsmodels
+tslearn
+
+# Texto
+nltk
+wordcloud
+PyPDF2
+
+# Redes neuronales
+tensorflow
+keras
+
+# Embeddings y modelos de lenguaje
+torch
+transformers
+sentence-transformers
+datasets
+
+# Uso de modelos por API (requieren una llave gratuita de Groq)
+groq
+langchain
+langchain-core
+langchain-groq
+langchain-community
+ddgs

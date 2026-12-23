@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credenciales: nunca deben subirse al repositorio
+.env
+.env.*
+.Renviron
+.streamlit/secrets.toml
+
+# Archivos que los notebooks extraen de los zip o generan al ejecutarse
+Defunciones_KM.csv
+Cluster_Nodos.csv
+labels_*.csv
+
+# Archivos que genera cada quien
+*.pickle
+etiquetas.csv

@@ -8,6 +8,7 @@ paquetes <- c(
   "ggplot2", "hrbrthemes", "plotly", "stargazer", "arsenal", "DT",
   # Modelos
   "caret", "MASS", "car", "lmtest", "sandwich", "glmtoolbox", "mfx", "erer", "e1071", "foreign",
+  "betareg", "lattice",
   # Causalidad
   "dagitty",
   # Servicios web y finanzas

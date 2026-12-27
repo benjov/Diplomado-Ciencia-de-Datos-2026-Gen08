@@ -77,7 +77,7 @@ Las dos valen lo mismo y se califican con los mismos criterios.
 | Los ajustes se hacen solo con entrenamiento | La instrucción se ajusta solo con entrenamiento |
 
 Para la Ruta B hay un ejemplo completo en
-`02 Temas selectos/04 Modelos de IA Generativa/13 Medir-con-un-LLM`, con otras noticias.
+`Sesión 10 - LLM como instrumento y agentes/10_1_Medir_con_un_LLM`, con otras noticias.
 
 ## Cierre común
 

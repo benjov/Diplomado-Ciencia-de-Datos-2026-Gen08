@@ -30,3 +30,4 @@ labels_*.csv
 # Archivos que genera cada quien
 *.pickle
 etiquetas.csv
+respuestas_groq*.csv

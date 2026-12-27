@@ -2,8 +2,7 @@
 
 **Tema:** árboles y bosques aleatorios. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** evaluación de clasificadores (matriz de confusión, ROC).
-**Notas relacionadas:** `main.tex`, capítulo 2, sección "Modelos de árboles de decisión y
-bosques aleatorios" (árboles de decisión, bagging, random forest, boosting).
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Árboles de decisión y bosques aleatorios" (árboles de decisión, bagging, random forest, boosting).
 
 ## Objetivo de la unidad
 

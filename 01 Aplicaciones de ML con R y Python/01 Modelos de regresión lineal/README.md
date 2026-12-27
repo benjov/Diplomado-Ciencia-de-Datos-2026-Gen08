@@ -1,8 +1,8 @@
 # 01 Modelos de regresión lineal
 
 **Temas:** esperanza condicional, causalidad y DAG; regresión lineal; Ridge y Lasso. Las fechas están en el calendario del `README.md` principal.
-**Notas relacionadas:** `main.tex`, sección "El concepto de esperanza condicional y Causalidad" y
-sección de regresión lineal y shrinkage (ridge/lasso).
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulos "Esperanza condicional y causalidad",
+"Regresión lineal" y "Aprendizaje estadístico y regularización" (ridge/lasso).
 
 ## Objetivo de la unidad
 

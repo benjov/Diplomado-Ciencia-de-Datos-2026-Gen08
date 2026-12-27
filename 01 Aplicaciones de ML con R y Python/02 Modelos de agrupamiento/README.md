@@ -2,7 +2,7 @@
 
 **Temas:** PCA; clustering (K-means, jerárquico, series de tiempo). Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** regresión lineal.
-**Notas relacionadas:** `main.tex`, capítulo de aprendizaje no supervisado (PCA, análisis
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Aprendizaje no supervisado" (PCA, análisis
 factorial, jerárquico, K-means, distancias de Minkowski, series de tiempo).
 
 ## Objetivo de la unidad

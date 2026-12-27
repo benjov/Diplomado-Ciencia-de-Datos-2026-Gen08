@@ -21,7 +21,7 @@ set.seed(2026)
 
 # Introducción
 
-Este documento acompaña la sección "El concepto de esperanza condicional y Causalidad" de las notas de clase. No repite las definiciones formales — eso ya está en las notas — sino que las hace tangibles con dos herramientas: grafos acíclicos dirigidos (DAG) dibujados con el paquete `dagitty`, y datos **simulados**, donde nosotros elegimos el efecto causal verdadero de antemano y podemos comparar contra lo que distintos modelos "ven" a partir de los datos.
+Este documento acompaña el capítulo "Esperanza condicional y causalidad" de las notas de clase. No repite las definiciones formales — eso ya está en las notas — sino que las hace tangibles con dos herramientas: grafos acíclicos dirigidos (DAG) dibujados con el paquete `dagitty`, y datos **simulados**, donde nosotros elegimos el efecto causal verdadero de antemano y podemos comparar contra lo que distintos modelos "ven" a partir de los datos.
 
 Recordemos la distinción central de las notas: **correlación no es causalidad**. La esperanza condicional $\mathbb{E}[y \mid x, \mathbf{C}]$ es un objeto puramente estadístico — un promedio de $y$ dado $x$ y un conjunto de variables de control $\mathbf{C}$ — y solo se puede interpretar como un efecto *causal* de $x$ sobre $y$ si $\mathbf{C}$ contiene las variables correctas. Los DAG son la herramienta que usamos para decidir cuáles son esas variables correctas.
 

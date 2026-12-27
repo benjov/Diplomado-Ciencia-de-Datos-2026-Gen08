@@ -2,8 +2,7 @@
 
 **Temas:** expresiones regulares, PDF y n-gramas; Naive Bayes y regresión logística con texto. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** logit. No requiere clustering ni PCA.
-**Notas relacionadas:** `main.tex`, capítulo 2, sección "Aplicación de modelos de análisis de
-texto" (expresiones regulares, N-gramas, Naive Bayes, regresión logística aplicada a texto).
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Análisis de texto" (expresiones regulares, N-gramas, Naive Bayes, regresión logística aplicada a texto).
 
 ## Objetivo de la unidad
 
@@ -30,5 +29,5 @@ dos algoritmos de línea base (Naive Bayes y regresión logística).
 
 Ambos notebooks de `14_Naive_Bayes` comparten el prefijo `14_`; el sufijo (`Classifier` vs.
 `Classifier_Text`) es lo que distingue el ejemplo tabular del de texto — revisarlos en ese orden.
-`main.tex`, subsección "Clasificación de texto con Naive Bayes", cita la carpeta
+En `00 Notas/Notas.pdf`, la subsección "Clasificación con Naive Bayes" cita la carpeta
 `14_Naive_Bayes` en general, no un archivo específico.

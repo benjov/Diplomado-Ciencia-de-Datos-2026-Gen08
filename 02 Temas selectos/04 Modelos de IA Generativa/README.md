@@ -3,7 +3,7 @@
 **Temas:** qué pasa dentro de un modelo de lenguaje, RAG, uso por API y agentes. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** `03 Aplicaciones NLP (word embeddings)`, en particular
 `06_Using_Embeddings_in_RAG_Inference.ipynb`, que deja el sistema RAG armado hasta el paso de recuperación.
-**Notas relacionadas:** capítulo 2, sección *"Introducción a los LLMs y aplicaciones basadas en LLMs"*.
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Modelos de lenguaje grandes (LLM) y agentes".
 
 ## Cómo está organizada la carpeta
 

@@ -2,7 +2,7 @@
 
 **Temas:** logit y evaluación de clasificadores; logit ordinal. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** regresión lineal.
-**Notas relacionadas:** `main.tex`, capítulo de modelos de respuesta binaria/multinomial/ordinal
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Modelos de respuesta discreta y evaluación de clasificadores"
 (incluye la derivación de la matriz de información esperada para logit/probit).
 
 ## Objetivo de la unidad

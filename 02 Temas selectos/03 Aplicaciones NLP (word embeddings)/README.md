@@ -2,8 +2,7 @@
 
 **Tema:** embeddings e introducción a RAG. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisitos:** PCA, K-means y *silhouette*; bolsa de palabras y clasificación de texto; redes neuronales.
-**Notas relacionadas:** `main.tex`, capítulo 2, sección *"Aplicaciones de modelos de lenguaje
-natural con bases vectoriales (word embeddings)"*.
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Embeddings y recuperación de información".
 
 ## Objetivo de la unidad
 

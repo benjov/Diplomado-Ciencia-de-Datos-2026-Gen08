@@ -2,7 +2,7 @@
 
 **Tema:** redes neuronales. Las fechas están en el calendario del `README.md` principal.
 **Prerrequisito:** `01 Modelos de árboles y bosques aleatorios`.
-**Notas relacionadas:** `main.tex`, capítulo 2, sección "Modelos de redes neuronales" (unidades
+**Notas relacionadas:** `00 Notas/Notas.pdf`, capítulo "Redes neuronales" (unidades
 neuronales, funciones de activación, preprocesamiento, backpropagation).
 
 ## Objetivo de la unidad

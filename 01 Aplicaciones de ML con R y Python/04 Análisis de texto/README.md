@@ -14,16 +14,21 @@ dos algoritmos de línea base (Naive Bayes y regresión logística).
 | Carpeta | Qué hace | Tiene ejercicios/reflexión |
 |---|---|---|
 | `11_Expresiones_Regulares` | Introducción a expresiones regulares en Python para procesamiento de texto. Una celda produce un error **a propósito**, para mostrar que una búsqueda sin resultados regresa `None`; el notebook lo explica. | Sí (varios) |
-| `12_Leer_Datos_PDF` | Extracción de datos tabulares desde PDF (precios máximos vigentes, publicaciones oficiales). Es más script que notebook narrativo (3 celdas markdown vs. 16 de código). | No |
+| `12_Leer_Datos_PDF` | Extracción de datos tabulares desde PDF (precios máximos vigentes, publicaciones oficiales). Es más script que notebook narrativo. Se puede dejar para casa si el tiempo es limitado. | Sí |
 | `13_N_Grams` | Modelos de lenguaje con n-gramas, desde la intuición hasta un modelo funcional. | Sí (varios) |
 
 ## Contenido: Naive Bayes y regresión logística
 
 | Carpeta | Qué hace | Tiene ejercicios/reflexión |
 |---|---|---|
-| `14_Naive_Bayes/14_Naive_Bayes_Classifier.ipynb` | Naive Bayes aplicado a datos tabulares (`adult.csv`), como introducción al algoritmo antes de aplicarlo a texto. | No |
+| `14_Naive_Bayes/14_Naive_Bayes_Classifier.ipynb` | Naive Bayes aplicado a datos tabulares (`adult.csv`), como introducción al algoritmo antes de aplicarlo a texto. | Sí |
 | `14_Naive_Bayes/14_Naive_Bayes_Classifier_Text.ipynb` | Naive Bayes multinomial aplicado a clasificación de noticias, evaluado con un conjunto de prueba. | Sí |
 | `15_Logistic_Regression/15_Logistic_Regression_TwitterSentimentAnalysis.ipynb` | Regresión logística multiclase para sentimiento en tuits y un caso real de **fuga de datos**: la exactitud baja mucho al repartir por tuit y no por renglón. | Sí |
+
+## Etiquetado y acuerdo entre personas
+
+El libro de códigos y la κ de Cohen se trabajan con `Tarea 02/Plantilla_Etiquetado.ipynb`, en la raíz del repositorio.
+En las notas es la sección "¿De dónde salen las etiquetas? Libro de códigos y acuerdo".
 
 ## Nota de navegación
 

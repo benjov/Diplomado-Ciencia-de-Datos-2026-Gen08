@@ -56,15 +56,20 @@ Diez sesiones de 4 horas, viernes y sábado, del 22 de enero al 20 de febrero de
 | 4 | sáb 30 ene | Clustering: K-means, jerárquico y series de tiempo. **Se encarga la Tarea 01** | `01/02 …/07_UnsupervisedClustering` y `08_Unsupervised_Clustering_Time_Series` |
 | 5 | vie 5 feb | Logit y evaluación de clasificadores | `01/03 …/09_Ejemplo_Logit_Delitos` |
 | 6 | sáb 6 feb | Logit ordinal. Texto I: expresiones regulares, PDF, n-gramas | `01/03 …/10_Ejemplo_Logit_Ordenado`; `01/04 …/11_` a `13_` |
-| 7 | vie 12 feb | Texto II: Naive Bayes, regresión logística, libro de códigos y acuerdo entre personas. **Entrega de la Tarea 01; se encarga la Tarea 02** | `01/04 …/14_Naive_Bayes` y `15_Logistic_Regression` |
+| 7 | vie 12 feb | Texto II: Naive Bayes, regresión logística, libro de códigos y acuerdo entre personas. **Entrega de la Tarea 01; se encarga la Tarea 02** | `01/04 …/14_Naive_Bayes` y `15_Logistic_Regression`; `Tarea 02/Plantilla_Etiquetado` |
 | 8 | sáb 13 feb | Árboles, bosques aleatorios y redes neuronales | `02/01 …` y `02/02 …` |
 | 9 | vie 19 feb | Embeddings, RAG y qué pasa dentro de un modelo de lenguaje | `02/03 …`; `02/04 …/07` y `09` |
-| 10 | sáb 20 feb | Modelos de lenguaje como instrumento de medición, agentes y ética. Avances de la Tarea 02 | `02/04 …/08 Building-a-Chat` |
+| 10 | sáb 20 feb | Modelos de lenguaje como instrumento de medición, agentes y ética. Avances de la Tarea 02 | `02/04 …/13 Medir-con-un-LLM` y `08 Building-a-Chat` |
 
 En la tabla, `01/…` es `01 Aplicaciones de ML con R y Python` y `02/…` es `02 Temas selectos`.
 
-**Dos sesiones adicionales**, viernes 26 y sábado 27 de febrero, para ver parte del material opcional. No
-cuentan para la evaluación.
+**Dos sesiones adicionales**, con material opcional. No cuentan para la evaluación. En las dos se reserva tiempo para
+dudas de la Tarea 02.
+
+| # | Fecha | Tema | Material de este repo |
+|---|---|---|---|
+| 11 | vie 26 feb | Publicar un asistente RAG y preparar tu entorno local | `02/04 …/10 App-RAG-Streamlit` y `11 Entorno-Local-VSCode` |
+| 12 | sáb 27 feb | Tu página personal | `02/04 …/12 Pagina-Personal-GitHub-Pages` |
 
 **Material opcional**, para esas sesiones o para trabajar por tu cuenta: las apps de Shiny (`05 Shiny App`, `11_App`), la app
 de RAG en Streamlit (`10 App-RAG-Streamlit`), el entorno local (`11 Entorno-Local-VSCode`) y la página

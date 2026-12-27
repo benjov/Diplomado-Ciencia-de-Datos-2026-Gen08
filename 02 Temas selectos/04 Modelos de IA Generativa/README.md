@@ -17,6 +17,7 @@ usa** por una API y, por último, **cómo se despliega** algo que otras personas
 10 App-RAG-Streamlit      lo mismo, desplegado en una URL pública      opcional
 11 Entorno-Local-VSCode   salir de Colab: Python, VS Code, Git, llaves opcional
 12 Pagina-Personal        tu página en GitHub Pages                    opcional
+13 Medir-con-un-LLM       clasificar textos con un libro de códigos    en clase
 ```
 
 ## Objetivo de la unidad
@@ -30,6 +31,7 @@ reconocer qué cambia, y qué se arriesga, cuando un modelo puede usar herramien
 - El notebook 07 corre en tu computadora: no necesita cuenta ni llave.
 - El 08 y el 09 usan una llave gratuita de Groq. Si prefieres no crearla, sigue la demostración en clase. La sección
   7 del notebook 09, que compara recuperadores, no llama al modelo de lenguaje.
+- El 13 trae respuestas guardadas: se hace completo sin cuenta ni llave.
 - Ninguna tarea exige usar esta carpeta.
 
 ## Material opcional: publicar algo tuyo
@@ -55,6 +57,7 @@ La 12 no depende de la 11: se hace por completo en el navegador.
 | `10 App-RAG-Streamlit/` | La aplicación desplegable: `streamlit_app.py`, `rag_core.py`, `corpus_diplomado.py` y la guía de despliegue. | Opcional |
 | `11 Entorno-Local-VSCode/` | Guía de instalación (Mac y Windows) y `verificar_entorno.py`, que revisa siete condiciones y dice qué falta. | Opcional |
 | `12 Pagina-Personal-GitHub-Pages/` | Guía de publicación **desde el navegador** (sin VS Code ni Git) y una plantilla HTML de una sola página, responsiva, sin dependencias y con marcadores `CAMBIA ESTO` en cada punto editable. | Opcional |
+| `13 Medir-con-un-LLM/13_Medir_con_un_LLM.ipynb` | El LLM como instrumento de medición: un libro de códigos como instrucción, salida con formato fijo, comparación con etiquetas existentes y con Naive Bayes, y variación al repetir. Sirve de modelo para la Ruta B de la Tarea 02. | En clase |
 
 > **Sobre la numeración.** Los números continúan la secuencia de todo `02 Temas selectos`
 > (01 árboles, 02–03 redes neuronales, 04–06 *embeddings*), de modo que el número de la carpeta y
@@ -105,6 +108,7 @@ Si alguien no la tiene, conviene crearla antes. La instalación de Git está doc
 |---|---|
 | Notebook `07_De_Texto_a_Respuesta.ipynb` | Google Colab o local (instala solo lo que falte; sin GPU) |
 | Notebook `09_RAG_Completo.ipynb` | Google Colab (instala solo lo que falte) |
+| Notebook `13_Medir_con_un_LLM.ipynb` | Local, o Colab si subes también `muestra_200.csv` y `respuestas_guardadas.csv` |
 | App de Streamlit | Se despliega en Streamlit Community Cloud desde el repositorio del estudiante |
 | `11 Entorno-Local-VSCode` | **En su computadora**, no en Colab: ése es justamente el objetivo |
 

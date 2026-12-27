@@ -76,6 +76,9 @@ Las dos valen lo mismo y se califican con los mismos criterios.
 | Reportar qué cambió entre los métodos y por qué | Reportar modelo, versión, fecha, instrucción exacta y cuánto varían las respuestas al repetir |
 | Los ajustes se hacen solo con entrenamiento | La instrucción se ajusta solo con entrenamiento |
 
+Para la Ruta B hay un ejemplo completo en
+`02 Temas selectos/04 Modelos de IA Generativa/13 Medir-con-un-LLM`, con otras noticias.
+
 ## Cierre común
 
 - Matriz de confusión, precisión y recuperación por categoría, en el conjunto de **prueba**.

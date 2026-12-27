@@ -14,5 +14,5 @@ en capas, y ver ese mismo mecanismo aplicado a un problema real de clasificació
 
 | Carpeta | Qué hace | Tiene ejercicios/reflexión |
 |---|---|---|
-| `02_Introduccion_a_Deep_Learning` | Introducción conceptual a redes neuronales/deep learning: qué es, por qué funciona, primeros ejemplos. | No |
+| `02_Introduccion_a_Deep_Learning` | Introducción conceptual a redes neuronales/deep learning: qué es, por qué funciona, primeros ejemplos. | Sí |
 | `03_Redes_Neuronales` | Aplica una red con capa(s) oculta(s) a clasificación de imágenes con el dataset MNIST (dígitos escritos a mano). Es el ejemplo más aplicado de la unidad — conviene verlo después de `02_Introduccion_a_Deep_Learning`. | Sí (varios) |

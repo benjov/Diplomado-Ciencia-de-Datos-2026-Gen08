@@ -167,6 +167,58 @@ summary(Reg_01)
 
 ```
 
+## Inferencia: ¿qué tan precisos son los coeficientes?
+
+El intervalo de confianza dice más que un asterisco: muestra los valores del parámetro que son
+compatibles con los datos.
+
+```{r IC_Reg_01}
+
+round( confint(Reg_01, level = 0.95), 4 )
+
+```
+
+Lee cada renglón con sus unidades. El gasto está en miles de dólares y las ventas en miles de unidades:
+el coeficiente de `TV` es el cambio esperado en miles de unidades vendidas por cada mil dólares más en
+televisión, con radio y periódicos constantes. Si el intervalo incluye el cero, los datos no permiten
+distinguir el efecto de cero; eso **no** demuestra que el efecto no exista.
+
+## Diagnóstico: ¿se cumplen los supuestos?
+
+```{r Diagnostico}
+
+plot(Reg_01, which = 1)
+
+```
+
+Si el modelo lineal fuera adecuado, los residuos formarían una banda sin forma alrededor de cero. Aquí
+se ve una curva: la relación no es una recta. Hay dos salidas comunes: tomar logaritmos o agregar
+polinomios. Probemos las dos.
+
+## Con logaritmos
+
+```{r Reg_Log}
+
+# radio tiene mercados con gasto cero, y log(0) no existe: solo transformamos TV
+Reg_Log <- lm(log(sales) ~ log(TV) + radio + newspaper, 
+              data = advertising)
+
+summary(Reg_Log)
+
+round( confint(Reg_Log, level = 0.95), 4 )
+
+```
+
+Ahora los coeficientes se leen en porcentaje. El de `log(TV)` es una **elasticidad**: cuánto cambian las
+ventas, en por ciento, cuando el gasto en televisión sube 1 por ciento. El de `radio` es una
+**semielasticidad**: multiplicado por 100, el cambio porcentual aproximado en las ventas por cada mil
+dólares más en radio.
+
+El $R^2$ de este modelo **no se compara** con el de `Reg_01`: uno explica el logaritmo de las ventas y el
+otro, las ventas.
+
+## Con polinomios
+
 
 ```{r Reg_02}
 
@@ -252,6 +304,9 @@ Results_Models
 ```
 
 # Estimación MACHINE LEARNING (ML)
+
+Hasta aquí usamos la regresión para **explicar**. Esta segunda parte la usa para **predecir** y es un
+puente hacia el siguiente tema: aprendizaje estadístico, con datos de entrenamiento y de validación.
 
 ```{r Split_Data}
 

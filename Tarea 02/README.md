@@ -21,7 +21,8 @@ etiquetar noticias a mano, entrenar un clasificador y compararlo con otro métod
 - Si vas a enviar textos a un servicio externo, **quita antes los nombres**, o usa un modelo que corra en
   tu computadora.
 - El tema puede ser difícil. Si alguien prefiere trabajar con otro corpus, puede pedirlo sin dar
-  explicaciones.
+  explicaciones, **a más tardar el viernes 19 de febrero**. Debe tener al menos 500 textos públicos en
+  español, y se califica con la misma rúbrica.
 
 ## Uso de IA
 

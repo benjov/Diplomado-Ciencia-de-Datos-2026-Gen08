@@ -26,6 +26,8 @@ Te comprometes a cuatro cosas:
 - Decisiones que el reporte no justifica.
 
 Si se detecta un uso no declarado, primero se conversa con el equipo y se pide completar la declaración.
+Si aun así no la completa, el equipo pierde los 10 puntos de la bitácora de verificación.
+
 No usaremos detectores automáticos de texto generado por IA como evidencia: se equivocan.
 
 ---

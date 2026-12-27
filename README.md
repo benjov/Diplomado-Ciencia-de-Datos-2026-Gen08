@@ -63,7 +63,10 @@ Diez sesiones de 4 horas, viernes y sábado, del 22 de enero al 20 de febrero de
 
 En la tabla, `01/…` es `01 Aplicaciones de ML con R y Python` y `02/…` es `02 Temas selectos`.
 
-**Material opcional**, para trabajar por tu cuenta: las apps de Shiny (`05 Shiny App`, `11_App`), la app
+**Dos sesiones adicionales**, viernes 26 y sábado 27 de febrero, para ver parte del material opcional. No
+cuentan para la evaluación.
+
+**Material opcional**, para esas sesiones o para trabajar por tu cuenta: las apps de Shiny (`05 Shiny App`, `11_App`), la app
 de RAG en Streamlit (`10 App-RAG-Streamlit`), el entorno local (`11 Entorno-Local-VSCode`) y la página
 personal (`12 Pagina-Personal-GitHub-Pages`).
 

@@ -25,7 +25,7 @@ de tiempo.
 | `04_5_Series_de_Tiempo_Acciones` | Python. Cuatro caminos para agrupar series, con acciones bursátiles. | Sí |
 | `04_6_Servicio_Web_CENACE` | R. Cómo consultar el servicio web del CENACE para descargar Precios Marginales Locales (PML). No es modelado: muestra de dónde salen los datos. | No |
 | `04_7_Generando_Datos_PML` | R. Con esa consulta genera `Datos_PML.csv` y `Datos_PML_Wide.csv`, los datos de `04_4`. | No |
-| `04_8_App_Shiny_Clustering` | R. Dos versiones de una app de Shiny para explorar los grupos de forma interactiva: `App-Base` y `App-Final`. | Es una app |
+| `04_8_App_Shiny_Clustering` | R. Cómo se construye una app de Shiny, en dos versiones: `App-Base` (la estructura mínima) y `App-Final` (compara precios de cuatro acciones entre dos fechas y descarga los datos). No hace clustering y necesita internet. | Es una app |
 
 ## Notas técnicas
 

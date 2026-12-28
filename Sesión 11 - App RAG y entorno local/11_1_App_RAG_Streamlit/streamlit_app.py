@@ -102,7 +102,7 @@ with st.expander("¿Qué puedo preguntarle?"):
         "- ¿Para qué sirve el prompt de sistema?\n"
         "- ¿Cuánto vale cada tarea en la calificación del módulo?\n\n"
         "Y para ver qué pasa cuando la pregunta se sale del temario, prueba con algo "
-        "como *¿cuál es la mejor receta de tacos al pastor?*"
+        "como *¿quién ganó el mundial de 2022?*"
     )
 
 

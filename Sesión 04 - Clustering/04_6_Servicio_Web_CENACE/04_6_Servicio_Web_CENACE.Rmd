@@ -90,7 +90,7 @@ Datos_PML <- as.data.frame( cbind( Fecha = dataframes_extraidos[[1]]$fecha,
                                    PML_08MDN.115 = dataframes_extraidos[[1]]$pml,
                                    PML_01NEC.85 = dataframes_extraidos[[2]]$pml,
                                    PML_01ITD.115 = dataframes_extraidos[[3]]$pml,
-                                   PML_01PCC.85 = dataframes_extraidos[[4]]$pml,
+                                   PML_03MIB.115 = dataframes_extraidos[[4]]$pml,
                                    PML_06PTA.138 = dataframes_extraidos[[5]]$pml ) )
 
 tail(Datos_PML)
@@ -100,7 +100,7 @@ tail(Datos_PML)
 df_Means <- data.frame( PML_08MDN.115 = mean(as.numeric(Datos_PML$PML_08MDN.115)),
                         PML_01NEC.85 = mean(as.numeric(Datos_PML$PML_01NEC.85)),
                         PML_01ITD.115 = mean(as.numeric(Datos_PML$PML_01ITD.115)),
-                        PML_01PCC.85 = mean(as.numeric(Datos_PML$PML_01PCC.85)),
+                        PML_03MIB.115 = mean(as.numeric(Datos_PML$PML_03MIB.115)),
                         PML_06PTA.138 = mean(as.numeric(Datos_PML$PML_06PTA.138)) )
 
 datatable( df_Means, rownames = F, options = list(ordering = T), 
@@ -134,13 +134,13 @@ fig <- fig %>% add_trace( y = as.numeric( Datos_PML$PML_01ITD.115 ), name = '01I
                           hovertemplate = paste( '<b>Precio</b>: $%{y:,.2f} en el momento: ',
                                                  '<b>%{text}</b>') )
 
-fig <- fig %>% add_trace( y = as.numeric( Datos_PML$PML_01PCC.85 ), name = '01PCC-85', 
+fig <- fig %>% add_trace( y = as.numeric( Datos_PML$PML_03MIB.115 ), name = '03MIB-115', 
                           type = 'scatter',  mode = 'lines', text = Datos_PML$Periodo, 
                           line = list(color = 'gold'),
                           hovertemplate = paste( '<b>Precio</b>: $%{y:,.2f} en el momento: ',
                                                  '<b>%{text}</b>') )
 
-fig <- fig %>% add_trace( y = as.numeric( Datos_PML$PML_06PTA.138 ), name = '06PTA.138', 
+fig <- fig %>% add_trace( y = as.numeric( Datos_PML$PML_06PTA.138 ), name = '06PTA-138', 
                           type = 'scatter',  mode = 'lines', text = Datos_PML$Periodo, 
                           line = list(color = 'orange'),
                           hovertemplate = paste( '<b>Precio</b>: $%{y:,.2f} en el momento: ',

@@ -87,7 +87,7 @@ Pega tu llave en la barra lateral y haz estas cuatro pruebas, en este orden:
 
 1. **Una pregunta del temario** — *¿Cuál es la diferencia entre Ridge y Lasso?*
    Abre el expansor "Fragmentos recuperados" y verifica que la respuesta cite lo que ahí dice.
-2. **Una pregunta fuera del temario** — *¿Cuál es la mejor receta de tacos al pastor?*
+2. **Una pregunta fuera del temario** — *¿Quién ganó el mundial de 2022?*
    Debe contestar que no tiene esa información, **sin llamar al modelo**.
 3. **Apaga el interruptor "Usar RAG"** y repite la pregunta 1. Compara: sin contexto el modelo
    responde de memoria, sin citar y con riesgo de inventar detalles.

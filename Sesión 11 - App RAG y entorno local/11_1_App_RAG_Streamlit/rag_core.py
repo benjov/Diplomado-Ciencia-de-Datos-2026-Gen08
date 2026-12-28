@@ -115,7 +115,7 @@ def modelos_disponibles(cliente):
     return sorted(m.id for m in cliente.models.list().data)
 
 
-def responder(cliente, mensajes, modelo=MODELO_POR_DEFECTO, temperatura=0.2, max_tokens=700):
+def responder(cliente, mensajes, modelo=MODELO_POR_DEFECTO, temperatura=0.2, max_tokens=1500):
     """Paso 3b de RAG: llama al modelo de lenguaje y devuelve el texto de la respuesta."""
     try:
         respuesta = cliente.chat.completions.create(
